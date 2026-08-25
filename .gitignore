@@ -1,8 +1,5 @@
 # Dati
-data/raw/*.csv
-data/processed/*.csv
-*.csv
-!matches.csv
+
 
 # Modelli e artefatti
 saved_models/
