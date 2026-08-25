@@ -1,0 +1,40 @@
+# Dati
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+!matches.csv
+
+# Modelli e artefatti
+saved_models/
+results/
+*.h5
+*.keras
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual env
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Vecchi file (sostituiti dalla nuova struttura in src/)
+# preprocessing.py, training.py, evaluate.py, models.py, config.py, finaltest.py
+# sono ancora nel repo per riferimento ma non piu' usati
